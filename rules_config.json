@@ -1,0 +1,68 @@
+{
+    "version": "4.0.0-UAS",
+    "institution": "Universitas Lembah Dempo",
+    "student": {
+        "nama": "Delta Rahayu",
+        "nim": "2431006"
+    },
+    "last_updated": "2026-12-26 03:06:09",
+    "bobot_khusus": {
+        "aktif_dtsen": 100,
+        "no_kip": 100,
+        "no_kks": 100,
+        "desil": {
+            "1": 150,
+            "2": 100,
+            "3": 70,
+            "4": 30
+        }
+    },
+    "faktor_bobot_ekonomi": 1.0,
+    "faktor_bobot_jarak": 1.0,
+    "bobot_prioritas_umum": {
+        "P1": 30,
+        "P2": 25,
+        "P3": 20,
+        "P4": 15,
+        "P5": 10,
+        "P6": 5
+    },
+    "kriteria_15_jarak_km": {
+        "nama": "Jarak Pusat Kota (KM)",
+        "minimal_km": 1,
+        "maksimal_km": 60,
+        "aturan": [
+            {
+                "kondisi": ">30",
+                "prioritas": "P1",
+                "poin": 30
+            },
+            {
+                "kondisi": "21-30",
+                "prioritas": "P2",
+                "poin": 25
+            },
+            {
+                "kondisi": "11-20",
+                "prioritas": "P3",
+                "poin": 20
+            },
+            {
+                "kondisi": "5-10",
+                "prioritas": "P4",
+                "poin": 15
+            },
+            {
+                "kondisi": "<5",
+                "prioritas": "P5",
+                "poin": 10
+            }
+        ]
+    },
+    "fuzzy_membership": {
+        "sangat_layak_min": 0.75,
+        "layak_min": 0.55,
+        "dipertimbangkan_min": 0.4
+    },
+    "faktor_bobot_kartu": 1.0
+}
